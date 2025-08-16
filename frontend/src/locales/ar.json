@@ -1,0 +1,136 @@
+{
+  "nav": {
+    "home": "الرئيسية",
+    "query": "استعلام",
+    "documents": "مستندات",
+    "translation": "ترجمة",
+    "analytics": "تحليلات",
+    "selectLanguage": "اختر اللغة"
+  },
+  "home": {
+    "title": "نظام RAG متعدد اللغات",
+    "subtitle": "توليد محسن للاسترجاع مع دعم متعدد اللغات",
+    "status": {
+      "online": "النظام متصل",
+      "offline": "النظام غير متصل"
+    },
+    "features": {
+      "query": {
+        "title": "استعلام ذكي",
+        "description": "اطرح أسئلة بأي لغة مدعومة واحصل على إجابات ذكية"
+      },
+      "documents": {
+        "title": "إدارة المستندات",
+        "description": "حمّل وأدر المستندات بعدة لغات"
+      },
+      "translation": {
+        "title": "ترجمة",
+        "description": "ترجمة عالية الجودة مع الحفاظ على السياق الثقافي"
+      },
+      "analytics": {
+        "title": "تحليلات",
+        "description": "عرض إحصائيات النظام ومقاييس الأداء"
+      }
+    },
+    "getStarted": "ابدأ",
+    "systemStats": "إحصائيات النظام",
+    "stats": {
+      "totalDocuments": "إجمالي المستندات",
+      "languageDistribution": "توزيع اللغات"
+    },
+    "supportedLanguages": "اللغات المدعومة"
+  },
+  "query": {
+    "title": "نظام الاستعلام",
+    "description": "اطرح أسئلة واحصل على إجابات ذكية بناءً على مستنداتك",
+    "inputLabel": "أدخل سؤالك",
+    "placeholder": "ماذا تريد أن تعرف؟",
+    "language": "اللغة",
+    "search": "بحث",
+    "enableCrossLanguage": "تفعيل متعدد اللغات",
+    "disableCrossLanguage": "إلغاء تفعيل متعدد اللغات",
+    "sourceLanguage": "اللغة المصدر",
+    "targetLanguage": "اللغة الهدف",
+    "suggestions": "اقتراحات الاستعلام",
+    "response": "الاستجابة",
+    "confidence": "الثقة",
+    "answer": "الإجابة",
+    "copyAnswer": "نسخ الإجابة",
+    "sources": "المصادر",
+    "source": "المصدر",
+    "queryLanguage": "لغة الاستعلام",
+    "responseLanguage": "لغة الاستجابة",
+    "resultsFound": "النتائج الموجودة"
+  },
+  "documents": {
+    "title": "إدارة المستندات",
+    "description": "حمّل وأدر المستندات لنظام RAG",
+    "fileUpload": "رفع الملفات",
+    "dragDrop": "اسحب وأفلت الملفات هنا، أو انقر للاختيار",
+    "dropHere": "أفلت الملفات هنا",
+    "supportedFormats": "الصيغ المدعومة: .txt, .md",
+    "textUpload": "رفع النص",
+    "addText": "إضافة محتوى نصي",
+    "uploadSettings": "إعدادات الرفع",
+    "language": "اللغة",
+    "source": "المصدر",
+    "sourcePlaceholder": "مصدر المستند أو الاسم",
+    "description": "الوصف",
+    "descriptionPlaceholder": "وصف مختصر للمستند",
+    "uploadedDocuments": "المستندات المرفوعة",
+    "noDocuments": "لا توجد مستندات مرفوعة",
+    "uploadFirst": "ارفع أول مستند للبدء",
+    "addTextContent": "إضافة محتوى نصي",
+    "textContent": "المحتوى النصي",
+    "textPlaceholder": "أدخل محتوى النص هنا...",
+    "upload": "رفع"
+  },
+  "translation": {
+    "title": "الترجمة",
+    "description": "ترجم النص بين اللغات المدعومة مع الحفاظ على السياق الثقافي",
+    "languageSettings": "إعدادات اللغة",
+    "sourceLanguage": "اللغة المصدر",
+    "targetLanguage": "اللغة الهدف",
+    "preserveContext": "الحفاظ على السياق الثقافي",
+    "detectedLanguage": "اللغة المكتشفة",
+    "sourceText": "النص المصدر",
+    "detectLanguage": "اكتشاف اللغة",
+    "translatedText": "النص المترجم",
+    "translate": "ترجمة",
+    "clear": "مسح الكل",
+    "translationInfo": "معلومات الترجمة",
+    "sourceInfo": "معلومات المصدر",
+    "targetInfo": "معلومات الهدف",
+    "characters": "أحرف",
+    "contextPreserved": "السياق محفوظ",
+    "contextNotPreserved": "السياق غير محفوظ",
+    "autoDetected": "اكتشاف تلقائي",
+    "sourcePlaceholder": "أدخل النص للترجمة...",
+    "translatedPlaceholder": "ستظهر الترجمة هنا..."
+  },
+  "analytics": {
+    "title": "التحليلات",
+    "description": "عرض إحصائيات النظام ومقاييس الأداء",
+    "totalDocuments": "إجمالي المستندات",
+    "supportedLanguages": "اللغات المدعومة",
+    "collectionName": "اسم المجموعة",
+    "languageDistribution": "توزيع اللغات",
+    "languageBreakdown": "تفصيل اللغات",
+    "languageDetails": "تفاصيل اللغة",
+    "systemInfo": "معلومات النظام"
+  },
+  "common": {
+    "cancel": "إلغاء",
+    "save": "حفظ",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "loading": "جاري التحميل...",
+    "error": "خطأ",
+    "success": "نجح",
+    "warning": "تحذير",
+    "info": "معلومات"
+  },
+  "errors": {
+    "routeNotFound": "المسار غير موجود"
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "query": "Consulta",
+    "documents": "Documentos",
+    "translation": "Traducción",
+    "analytics": "Análisis",
+    "selectLanguage": "Seleccionar Idioma"
+  },
+  "home": {
+    "title": "Sistema RAG Multiidioma",
+    "subtitle": "Generación Aumentada de Recuperación Avanzada con Soporte Multiidioma",
+    "status": {
+      "online": "Sistema En Línea",
+      "offline": "Sistema Desconectado"
+    },
+    "features": {
+      "query": {
+        "title": "Consulta Inteligente",
+        "description": "Haz preguntas en cualquier idioma soportado y obtén respuestas inteligentes"
+      },
+      "documents": {
+        "title": "Gestión de Documentos",
+        "description": "Sube y gestiona documentos en múltiples idiomas"
+      },
+      "translation": {
+        "title": "Traducción",
+        "description": "Traducción de alta calidad con preservación del contexto cultural"
+      },
+      "analytics": {
+        "title": "Análisis",
+        "description": "Ver estadísticas del sistema y métricas de rendimiento"
+      }
+    },
+    "getStarted": "Comenzar",
+    "systemStats": "Estadísticas del Sistema",
+    "stats": {
+      "totalDocuments": "Total de Documentos",
+      "languageDistribution": "Distribución de Idiomas"
+    },
+    "supportedLanguages": "Idiomas Soportados"
+  },
+  "query": {
+    "title": "Sistema de Consulta",
+    "description": "Haz preguntas y obtén respuestas inteligentes basadas en tus documentos",
+    "inputLabel": "Ingresa tu pregunta",
+    "placeholder": "¿Qué te gustaría saber?",
+    "language": "Idioma",
+    "search": "Buscar",
+    "enableCrossLanguage": "Habilitar Multiidioma",
+    "disableCrossLanguage": "Deshabilitar Multiidioma",
+    "sourceLanguage": "Idioma Origen",
+    "targetLanguage": "Idioma Destino",
+    "suggestions": "Sugerencias de Consulta",
+    "response": "Respuesta",
+    "confidence": "Confianza",
+    "answer": "Respuesta",
+    "copyAnswer": "Copiar Respuesta",
+    "sources": "Fuentes",
+    "source": "Fuente",
+    "queryLanguage": "Idioma de Consulta",
+    "responseLanguage": "Idioma de Respuesta",
+    "resultsFound": "Resultados Encontrados"
+  },
+  "documents": {
+    "title": "Gestión de Documentos",
+    "description": "Sube y gestiona documentos para el sistema RAG",
+    "fileUpload": "Subida de Archivos",
+    "dragDrop": "Arrastra y suelta archivos aquí, o haz clic para seleccionar",
+    "dropHere": "Suelta archivos aquí",
+    "supportedFormats": "Formatos soportados: .txt, .md",
+    "textUpload": "Subida de Texto",
+    "addText": "Agregar Contenido de Texto",
+    "uploadSettings": "Configuración de Subida",
+    "language": "Idioma",
+    "source": "Fuente",
+    "sourcePlaceholder": "Fuente del documento o nombre",
+    "description": "Descripción",
+    "descriptionPlaceholder": "Breve descripción del documento",
+    "uploadedDocuments": "Documentos Subidos",
+    "noDocuments": "No hay documentos subidos",
+    "uploadFirst": "Sube tu primer documento para comenzar",
+    "addTextContent": "Agregar Contenido de Texto",
+    "textContent": "Contenido de Texto",
+    "textPlaceholder": "Ingresa tu contenido de texto aquí...",
+    "upload": "Subir"
+  },
+  "translation": {
+    "title": "Traducción",
+    "description": "Traduce texto entre idiomas soportados con preservación del contexto cultural",
+    "languageSettings": "Configuración de Idioma",
+    "sourceLanguage": "Idioma Origen",
+    "targetLanguage": "Idioma Destino",
+    "preserveContext": "Preservar Contexto Cultural",
+    "detectedLanguage": "Idioma Detectado",
+    "sourceText": "Texto Origen",
+    "detectLanguage": "Detectar Idioma",
+    "translatedText": "Texto Traducido",
+    "translate": "Traducir",
+    "clear": "Limpiar Todo",
+    "translationInfo": "Información de Traducción",
+    "sourceInfo": "Información de Origen",
+    "targetInfo": "Información de Destino",
+    "characters": "caracteres",
+    "contextPreserved": "Contexto Preservado",
+    "contextNotPreserved": "Contexto No Preservado",
+    "autoDetected": "Auto-Detectado",
+    "sourcePlaceholder": "Ingresa texto para traducir...",
+    "translatedPlaceholder": "La traducción aparecerá aquí..."
+  },
+  "analytics": {
+    "title": "Análisis",
+    "description": "Ver estadísticas del sistema y métricas de rendimiento",
+    "totalDocuments": "Total de Documentos",
+    "supportedLanguages": "Idiomas Soportados",
+    "collectionName": "Nombre de Colección",
+    "languageDistribution": "Distribución de Idiomas",
+    "languageBreakdown": "Desglose de Idiomas",
+    "languageDetails": "Detalles de Idioma",
+    "systemInfo": "Información del Sistema"
+  },
+  "common": {
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "loading": "Cargando...",
+    "error": "Error",
+    "success": "Éxito",
+    "warning": "Advertencia",
+    "info": "Información"
+  },
+  "errors": {
+    "routeNotFound": "Ruta no encontrada"
+  }
+}

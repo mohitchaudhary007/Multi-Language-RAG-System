@@ -1,0 +1,136 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "query": "Abfrage",
+    "documents": "Dokumente",
+    "translation": "Übersetzung",
+    "analytics": "Analysen",
+    "selectLanguage": "Sprache Auswählen"
+  },
+  "home": {
+    "title": "Mehrsprachiges RAG-System",
+    "subtitle": "Erweiterte Retrieval-Augmented Generation mit Mehrsprachunterstützung",
+    "status": {
+      "online": "System Online",
+      "offline": "System Offline"
+    },
+    "features": {
+      "query": {
+        "title": "Intelligente Abfrage",
+        "description": "Stellen Sie Fragen in jeder unterstützten Sprache und erhalten Sie intelligente Antworten"
+      },
+      "documents": {
+        "title": "Dokumentenverwaltung",
+        "description": "Laden Sie Dokumente in mehreren Sprachen hoch und verwalten Sie sie"
+      },
+      "translation": {
+        "title": "Übersetzung",
+        "description": "Hochwertige Übersetzung mit Bewahrung des kulturellen Kontexts"
+      },
+      "analytics": {
+        "title": "Analysen",
+        "description": "Systemstatistiken und Leistungsmetriken anzeigen"
+      }
+    },
+    "getStarted": "Loslegen",
+    "systemStats": "Systemstatistiken",
+    "stats": {
+      "totalDocuments": "Gesamtdokumente",
+      "languageDistribution": "Sprachverteilung"
+    },
+    "supportedLanguages": "Unterstützte Sprachen"
+  },
+  "query": {
+    "title": "Abfragesystem",
+    "description": "Stellen Sie Fragen und erhalten Sie intelligente Antworten basierend auf Ihren Dokumenten",
+    "inputLabel": "Geben Sie Ihre Frage ein",
+    "placeholder": "Was möchten Sie wissen?",
+    "language": "Sprache",
+    "search": "Suchen",
+    "enableCrossLanguage": "Mehrsprachig Aktivieren",
+    "disableCrossLanguage": "Mehrsprachig Deaktivieren",
+    "sourceLanguage": "Quellsprache",
+    "targetLanguage": "Zielsprache",
+    "suggestions": "Abfragevorschläge",
+    "response": "Antwort",
+    "confidence": "Vertrauen",
+    "answer": "Antwort",
+    "copyAnswer": "Antwort Kopieren",
+    "sources": "Quellen",
+    "source": "Quelle",
+    "queryLanguage": "Abfragesprache",
+    "responseLanguage": "Antwortsprache",
+    "resultsFound": "Gefundene Ergebnisse"
+  },
+  "documents": {
+    "title": "Dokumentenverwaltung",
+    "description": "Laden Sie Dokumente für das RAG-System hoch und verwalten Sie sie",
+    "fileUpload": "Datei-Upload",
+    "dragDrop": "Dateien hierher ziehen und ablegen, oder klicken Sie zum Auswählen",
+    "dropHere": "Dateien hier ablegen",
+    "supportedFormats": "Unterstützte Formate: .txt, .md",
+    "textUpload": "Text-Upload",
+    "addText": "Textinhalt Hinzufügen",
+    "uploadSettings": "Upload-Einstellungen",
+    "language": "Sprache",
+    "source": "Quelle",
+    "sourcePlaceholder": "Dokumentenquelle oder Name",
+    "description": "Beschreibung",
+    "descriptionPlaceholder": "Kurze Beschreibung des Dokuments",
+    "uploadedDocuments": "Hochgeladene Dokumente",
+    "noDocuments": "Keine Dokumente hochgeladen",
+    "uploadFirst": "Laden Sie Ihr erstes Dokument hoch, um zu beginnen",
+    "addTextContent": "Textinhalt Hinzufügen",
+    "textContent": "Textinhalt",
+    "textPlaceholder": "Geben Sie Ihren Textinhalt hier ein...",
+    "upload": "Hochladen"
+  },
+  "translation": {
+    "title": "Übersetzung",
+    "description": "Übersetzen Sie Text zwischen unterstützten Sprachen mit Bewahrung des kulturellen Kontexts",
+    "languageSettings": "Spracheinstellungen",
+    "sourceLanguage": "Quellsprache",
+    "targetLanguage": "Zielsprache",
+    "preserveContext": "Kulturellen Kontext Bewahren",
+    "detectedLanguage": "Erkannte Sprache",
+    "sourceText": "Quelltext",
+    "detectLanguage": "Sprache Erkennen",
+    "translatedText": "Übersetzter Text",
+    "translate": "Übersetzen",
+    "clear": "Alles Löschen",
+    "translationInfo": "Übersetzungsinformationen",
+    "sourceInfo": "Quellinformationen",
+    "targetInfo": "Zielinformationen",
+    "characters": "Zeichen",
+    "contextPreserved": "Kontext Bewahrt",
+    "contextNotPreserved": "Kontext Nicht Bewahrt",
+    "autoDetected": "Auto-Erkannt",
+    "sourcePlaceholder": "Geben Sie Text zum Übersetzen ein...",
+    "translatedPlaceholder": "Die Übersetzung erscheint hier..."
+  },
+  "analytics": {
+    "title": "Analysen",
+    "description": "Systemstatistiken und Leistungsmetriken anzeigen",
+    "totalDocuments": "Gesamtdokumente",
+    "supportedLanguages": "Unterstützte Sprachen",
+    "collectionName": "Sammlungsname",
+    "languageDistribution": "Sprachverteilung",
+    "languageBreakdown": "Sprachaufschlüsselung",
+    "languageDetails": "Sprachdetails",
+    "systemInfo": "Systeminformationen"
+  },
+  "common": {
+    "cancel": "Abbrechen",
+    "save": "Speichern",
+    "delete": "Löschen",
+    "edit": "Bearbeiten",
+    "loading": "Laden...",
+    "error": "Fehler",
+    "success": "Erfolg",
+    "warning": "Warnung",
+    "info": "Information"
+  },
+  "errors": {
+    "routeNotFound": "Route nicht gefunden"
+  }
+}

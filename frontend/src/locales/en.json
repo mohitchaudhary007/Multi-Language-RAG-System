@@ -1,0 +1,136 @@
+{
+  "nav": {
+    "home": "Home",
+    "query": "Query",
+    "documents": "Documents",
+    "translation": "Translation",
+    "analytics": "Analytics",
+    "selectLanguage": "Select Language"
+  },
+  "home": {
+    "title": "Multi-Language RAG System",
+    "subtitle": "Advanced Retrieval-Augmented Generation with Multi-Language Support",
+    "status": {
+      "online": "System Online",
+      "offline": "System Offline"
+    },
+    "features": {
+      "query": {
+        "title": "Smart Query",
+        "description": "Ask questions in any supported language and get intelligent responses"
+      },
+      "documents": {
+        "title": "Document Management",
+        "description": "Upload and manage documents in multiple languages"
+      },
+      "translation": {
+        "title": "Translation",
+        "description": "High-quality translation with cultural context preservation"
+      },
+      "analytics": {
+        "title": "Analytics",
+        "description": "View system statistics and performance metrics"
+      }
+    },
+    "getStarted": "Get Started",
+    "systemStats": "System Statistics",
+    "stats": {
+      "totalDocuments": "Total Documents",
+      "languageDistribution": "Language Distribution"
+    },
+    "supportedLanguages": "Supported Languages"
+  },
+  "query": {
+    "title": "Query System",
+    "description": "Ask questions and get intelligent responses based on your documents",
+    "inputLabel": "Enter your question",
+    "placeholder": "What would you like to know?",
+    "language": "Language",
+    "search": "Search",
+    "enableCrossLanguage": "Enable Cross-Language",
+    "disableCrossLanguage": "Disable Cross-Language",
+    "sourceLanguage": "Source Language",
+    "targetLanguage": "Target Language",
+    "suggestions": "Query Suggestions",
+    "response": "Response",
+    "confidence": "Confidence",
+    "answer": "Answer",
+    "copyAnswer": "Copy Answer",
+    "sources": "Sources",
+    "source": "Source",
+    "queryLanguage": "Query Language",
+    "responseLanguage": "Response Language",
+    "resultsFound": "Results Found"
+  },
+  "documents": {
+    "title": "Document Management",
+    "description": "Upload and manage documents for the RAG system",
+    "fileUpload": "File Upload",
+    "dragDrop": "Drag and drop files here, or click to select",
+    "dropHere": "Drop files here",
+    "supportedFormats": "Supported formats: .txt, .md",
+    "textUpload": "Text Upload",
+    "addText": "Add Text Content",
+    "uploadSettings": "Upload Settings",
+    "language": "Language",
+    "source": "Source",
+    "sourcePlaceholder": "Document source or name",
+    "description": "Description",
+    "descriptionPlaceholder": "Brief description of the document",
+    "uploadedDocuments": "Uploaded Documents",
+    "noDocuments": "No documents uploaded",
+    "uploadFirst": "Upload your first document to get started",
+    "addTextContent": "Add Text Content",
+    "textContent": "Text Content",
+    "textPlaceholder": "Enter your text content here...",
+    "upload": "Upload"
+  },
+  "translation": {
+    "title": "Translation",
+    "description": "Translate text between supported languages with cultural context preservation",
+    "languageSettings": "Language Settings",
+    "sourceLanguage": "Source Language",
+    "targetLanguage": "Target Language",
+    "preserveContext": "Preserve Cultural Context",
+    "detectedLanguage": "Detected Language",
+    "sourceText": "Source Text",
+    "detectLanguage": "Detect Language",
+    "translatedText": "Translated Text",
+    "translate": "Translate",
+    "clear": "Clear All",
+    "translationInfo": "Translation Information",
+    "sourceInfo": "Source Information",
+    "targetInfo": "Target Information",
+    "characters": "characters",
+    "contextPreserved": "Context Preserved",
+    "contextNotPreserved": "Context Not Preserved",
+    "autoDetected": "Auto-Detected",
+    "sourcePlaceholder": "Enter text to translate...",
+    "translatedPlaceholder": "Translation will appear here..."
+  },
+  "analytics": {
+    "title": "Analytics",
+    "description": "View system statistics and performance metrics",
+    "totalDocuments": "Total Documents",
+    "supportedLanguages": "Supported Languages",
+    "collectionName": "Collection Name",
+    "languageDistribution": "Language Distribution",
+    "languageBreakdown": "Language Breakdown",
+    "languageDetails": "Language Details",
+    "systemInfo": "System Information"
+  },
+  "common": {
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "warning": "Warning",
+    "info": "Information"
+  },
+  "errors": {
+    "routeNotFound": "Route not found"
+  }
+}

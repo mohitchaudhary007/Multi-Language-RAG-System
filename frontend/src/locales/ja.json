@@ -1,0 +1,136 @@
+{
+  "nav": {
+    "home": "ホーム",
+    "query": "クエリ",
+    "documents": "ドキュメント",
+    "translation": "翻訳",
+    "analytics": "分析",
+    "selectLanguage": "言語選択"
+  },
+  "home": {
+    "title": "多言語RAGシステム",
+    "subtitle": "多言語サポートを備えた高度な検索強化生成",
+    "status": {
+      "online": "システムオンライン",
+      "offline": "システムオフライン"
+    },
+    "features": {
+      "query": {
+        "title": "スマートクエリ",
+        "description": "サポートされている言語で質問し、インテリジェントな回答を得る"
+      },
+      "documents": {
+        "title": "ドキュメント管理",
+        "description": "複数の言語でドキュメントをアップロード・管理"
+      },
+      "translation": {
+        "title": "翻訳",
+        "description": "文化的コンテキストを保持した高品質翻訳"
+      },
+      "analytics": {
+        "title": "分析",
+        "description": "システム統計とパフォーマンス指標を表示"
+      }
+    },
+    "getStarted": "開始",
+    "systemStats": "システム統計",
+    "stats": {
+      "totalDocuments": "ドキュメント総数",
+      "languageDistribution": "言語分布"
+    },
+    "supportedLanguages": "サポート言語"
+  },
+  "query": {
+    "title": "クエリシステム",
+    "description": "質問して、ドキュメントに基づいたインテリジェントな回答を得る",
+    "inputLabel": "質問を入力",
+    "placeholder": "何を知りたいですか？",
+    "language": "言語",
+    "search": "検索",
+    "enableCrossLanguage": "多言語を有効化",
+    "disableCrossLanguage": "多言語を無効化",
+    "sourceLanguage": "ソース言語",
+    "targetLanguage": "ターゲット言語",
+    "suggestions": "クエリ提案",
+    "response": "回答",
+    "confidence": "信頼度",
+    "answer": "回答",
+    "copyAnswer": "回答をコピー",
+    "sources": "ソース",
+    "source": "ソース",
+    "queryLanguage": "クエリ言語",
+    "responseLanguage": "回答言語",
+    "resultsFound": "見つかった結果"
+  },
+  "documents": {
+    "title": "ドキュメント管理",
+    "description": "RAGシステム用のドキュメントをアップロード・管理",
+    "fileUpload": "ファイルアップロード",
+    "dragDrop": "ファイルをここにドラッグ＆ドロップ、またはクリックして選択",
+    "dropHere": "ここにファイルをドロップ",
+    "supportedFormats": "サポート形式：.txt, .md",
+    "textUpload": "テキストアップロード",
+    "addText": "テキストコンテンツを追加",
+    "uploadSettings": "アップロード設定",
+    "language": "言語",
+    "source": "ソース",
+    "sourcePlaceholder": "ドキュメントソースまたは名前",
+    "description": "説明",
+    "descriptionPlaceholder": "ドキュメントの簡単な説明",
+    "uploadedDocuments": "アップロード済みドキュメント",
+    "noDocuments": "アップロードされたドキュメントがありません",
+    "uploadFirst": "最初のドキュメントをアップロードして開始",
+    "addTextContent": "テキストコンテンツを追加",
+    "textContent": "テキストコンテンツ",
+    "textPlaceholder": "ここにテキストコンテンツを入力...",
+    "upload": "アップロード"
+  },
+  "translation": {
+    "title": "翻訳",
+    "description": "サポートされている言語間でテキストを翻訳し、文化的コンテキストを保持",
+    "languageSettings": "言語設定",
+    "sourceLanguage": "ソース言語",
+    "targetLanguage": "ターゲット言語",
+    "preserveContext": "文化的コンテキストを保持",
+    "detectedLanguage": "検出された言語",
+    "sourceText": "ソーステキスト",
+    "detectLanguage": "言語を検出",
+    "translatedText": "翻訳テキスト",
+    "translate": "翻訳",
+    "clear": "すべてクリア",
+    "translationInfo": "翻訳情報",
+    "sourceInfo": "ソース情報",
+    "targetInfo": "ターゲット情報",
+    "characters": "文字",
+    "contextPreserved": "コンテキスト保持済み",
+    "contextNotPreserved": "コンテキスト未保持",
+    "autoDetected": "自動検出",
+    "sourcePlaceholder": "翻訳するテキストを入力...",
+    "translatedPlaceholder": "翻訳がここに表示されます..."
+  },
+  "analytics": {
+    "title": "分析",
+    "description": "システム統計とパフォーマンス指標を表示",
+    "totalDocuments": "ドキュメント総数",
+    "supportedLanguages": "サポート言語",
+    "collectionName": "コレクション名",
+    "languageDistribution": "言語分布",
+    "languageBreakdown": "言語内訳",
+    "languageDetails": "言語詳細",
+    "systemInfo": "システム情報"
+  },
+  "common": {
+    "cancel": "キャンセル",
+    "save": "保存",
+    "delete": "削除",
+    "edit": "編集",
+    "loading": "読み込み中...",
+    "error": "エラー",
+    "success": "成功",
+    "warning": "警告",
+    "info": "情報"
+  },
+  "errors": {
+    "routeNotFound": "ルートが見つかりません"
+  }
+}

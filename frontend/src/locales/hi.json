@@ -1,0 +1,136 @@
+{
+  "nav": {
+    "home": "होम",
+    "query": "प्रश्न",
+    "documents": "दस्तावेज़",
+    "translation": "अनुवाद",
+    "analytics": "विश्लेषण",
+    "selectLanguage": "भाषा चुनें"
+  },
+  "home": {
+    "title": "बहुभाषी RAG सिस्टम",
+    "subtitle": "बहुभाषी समर्थन के साथ उन्नत पुनर्प्राप्ति-संवर्धित जनरेशन",
+    "status": {
+      "online": "सिस्टम ऑनलाइन",
+      "offline": "सिस्टम ऑफलाइन"
+    },
+    "features": {
+      "query": {
+        "title": "स्मार्ट प्रश्न",
+        "description": "किसी भी समर्थित भाषा में प्रश्न पूछें और बुद्धिमान उत्तर प्राप्त करें"
+      },
+      "documents": {
+        "title": "दस्तावेज़ प्रबंधन",
+        "description": "कई भाषाओं में दस्तावेज़ अपलोड और प्रबंधित करें"
+      },
+      "translation": {
+        "title": "अनुवाद",
+        "description": "सांस्कृतिक संदर्भ संरक्षण के साथ उच्च गुणवत्ता वाला अनुवाद"
+      },
+      "analytics": {
+        "title": "विश्लेषण",
+        "description": "सिस्टम आंकड़े और प्रदर्शन मेट्रिक्स देखें"
+      }
+    },
+    "getStarted": "शुरू करें",
+    "systemStats": "सिस्टम आंकड़े",
+    "stats": {
+      "totalDocuments": "कुल दस्तावेज़",
+      "languageDistribution": "भाषा वितरण"
+    },
+    "supportedLanguages": "समर्थित भाषाएं"
+  },
+  "query": {
+    "title": "प्रश्न सिस्टम",
+    "description": "प्रश्न पूछें और अपने दस्तावेज़ों के आधार पर बुद्धिमान उत्तर प्राप्त करें",
+    "inputLabel": "अपना प्रश्न दर्ज करें",
+    "placeholder": "आप क्या जानना चाहते हैं?",
+    "language": "भाषा",
+    "search": "खोजें",
+    "enableCrossLanguage": "क्रॉस-भाषा सक्षम करें",
+    "disableCrossLanguage": "क्रॉस-भाषा अक्षम करें",
+    "sourceLanguage": "स्रोत भाषा",
+    "targetLanguage": "लक्ष्य भाषा",
+    "suggestions": "प्रश्न सुझाव",
+    "response": "उत्तर",
+    "confidence": "विश्वास",
+    "answer": "उत्तर",
+    "copyAnswer": "उत्तर कॉपी करें",
+    "sources": "स्रोत",
+    "source": "स्रोत",
+    "queryLanguage": "प्रश्न भाषा",
+    "responseLanguage": "उत्तर भाषा",
+    "resultsFound": "पाए गए परिणाम"
+  },
+  "documents": {
+    "title": "दस्तावेज़ प्रबंधन",
+    "description": "RAG सिस्टम के लिए दस्तावेज़ अपलोड और प्रबंधित करें",
+    "fileUpload": "फ़ाइल अपलोड",
+    "dragDrop": "फ़ाइलें यहाँ खींचें और छोड़ें, या चुनने के लिए क्लिक करें",
+    "dropHere": "फ़ाइलें यहाँ छोड़ें",
+    "supportedFormats": "समर्थित प्रारूप: .txt, .md",
+    "textUpload": "टेक्स्ट अपलोड",
+    "addText": "टेक्स्ट सामग्री जोड़ें",
+    "uploadSettings": "अपलोड सेटिंग्स",
+    "language": "भाषा",
+    "source": "स्रोत",
+    "sourcePlaceholder": "दस्तावेज़ स्रोत या नाम",
+    "description": "विवरण",
+    "descriptionPlaceholder": "दस्तावेज़ का संक्षिप्त विवरण",
+    "uploadedDocuments": "अपलोड किए गए दस्तावेज़",
+    "noDocuments": "कोई दस्तावेज़ अपलोड नहीं किया गया",
+    "uploadFirst": "शुरू करने के लिए अपना पहला दस्तावेज़ अपलोड करें",
+    "addTextContent": "टेक्स्ट सामग्री जोड़ें",
+    "textContent": "टेक्स्ट सामग्री",
+    "textPlaceholder": "यहाँ अपनी टेक्स्ट सामग्री दर्ज करें...",
+    "upload": "अपलोड करें"
+  },
+  "translation": {
+    "title": "अनुवाद",
+    "description": "सांस्कृतिक संदर्भ संरक्षण के साथ समर्थित भाषाओं के बीच टेक्स्ट का अनुवाद करें",
+    "languageSettings": "भाषा सेटिंग्स",
+    "sourceLanguage": "स्रोत भाषा",
+    "targetLanguage": "लक्ष्य भाषा",
+    "preserveContext": "सांस्कृतिक संदर्भ संरक्षित करें",
+    "detectedLanguage": "पता लगाई गई भाषा",
+    "sourceText": "स्रोत टेक्स्ट",
+    "detectLanguage": "भाषा का पता लगाएं",
+    "translatedText": "अनूदित टेक्स्ट",
+    "translate": "अनुवाद करें",
+    "clear": "सब कुछ साफ़ करें",
+    "translationInfo": "अनुवाद जानकारी",
+    "sourceInfo": "स्रोत जानकारी",
+    "targetInfo": "लक्ष्य जानकारी",
+    "characters": "अक्षर",
+    "contextPreserved": "संदर्भ संरक्षित",
+    "contextNotPreserved": "संदर्भ संरक्षित नहीं",
+    "autoDetected": "स्वतः पता लगाया गया",
+    "sourcePlaceholder": "अनुवाद के लिए टेक्स्ट दर्ज करें...",
+    "translatedPlaceholder": "अनुवाद यहाँ दिखाई देगा..."
+  },
+  "analytics": {
+    "title": "विश्लेषण",
+    "description": "सिस्टम आंकड़े और प्रदर्शन मेट्रिक्स देखें",
+    "totalDocuments": "कुल दस्तावेज़",
+    "supportedLanguages": "समर्थित भाषाएं",
+    "collectionName": "संग्रह नाम",
+    "languageDistribution": "भाषा वितरण",
+    "languageBreakdown": "भाषा विवरण",
+    "languageDetails": "भाषा विवरण",
+    "systemInfo": "सिस्टम जानकारी"
+  },
+  "common": {
+    "cancel": "रद्द करें",
+    "save": "सहेजें",
+    "delete": "हटाएं",
+    "edit": "संपादित करें",
+    "loading": "लोड हो रहा है...",
+    "error": "त्रुटि",
+    "success": "सफलता",
+    "warning": "चेतावनी",
+    "info": "जानकारी"
+  },
+  "errors": {
+    "routeNotFound": "रूट नहीं मिला"
+  }
+}
